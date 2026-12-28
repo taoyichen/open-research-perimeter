@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 394" width="960" height="394" role="img" aria-labelledby="title-corporate-closure" aria-describedby="desc-corporate-closure">
+  <title id="title-corporate-closure">Open-Research Perimeter Transitive Corporate &amp; Model Disqualification Map</title>
+  <desc id="desc-corporate-closure">Accessible WCAG 2.2 AAA diagram listing every primary disqualified corporation and transitively disqualified subsidiary, crawler, and proprietary model family.</desc>
+  <rect x="0" y="0" width="960" height="394" fill="#0B132B"/>
+  <text x="28" y="42" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="21" font-weight="700">Open-Research Perimeter: Z3-Verified Transitive Anti-Enclosure Schedule</text>
+  <text x="28" y="70" fill="#E0FBFC" font-family="system-ui, sans-serif" font-size="14">Overlay Schedule Version 2026.12.28 · Section 2 Notice Safe Harbor Active</text>
+  <rect x="28" y="96" width="904" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="124" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">Anthropic_PBC — Anthropic, PBC (Primary Disqualified Entity)</text>
+  <text x="46" y="148" fill="#E0FBFC" font-family="system-ui, sans-serif" font-size="13">AS399358 · 84 IPv4 / 1 IPv6 CIDRs · Crawlers: ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai</text>
+  <rect x="28" y="180" width="904" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="208" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">Bun_OvenSh — Bun / Oven-sh (acquired_subsidiary)</text>
+  <text x="46" y="232" fill="#E0FBFC" font-family="system-ui, sans-serif" font-size="13">Transitively disqualified via Anthropic, PBC under Section 3 ([CLAUSE_3])</text>
+  <rect x="28" y="264" width="904" height="68" rx="8" ry="8" fill="#1C2541" stroke="#6FFFE9" stroke-width="2"/>
+  <text x="46" y="292" fill="#FFFFFF" font-family="monospace" font-size="15" font-weight="700">Claude_Model_Family — Claude Proprietary Model &amp; Agent Family (operated_ai_model_and_agent_system)</text>
+  <text x="46" y="316" fill="#E0FBFC" font-family="system-ui, sans-serif" font-size="13">Transitively disqualified via Anthropic, PBC under Section 3 ([CLAUSE_3])</text>
+</svg>

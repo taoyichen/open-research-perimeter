@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "open-research-perimeter"
+version = "1.0.0"
+description = "Z3-verified Open-Research Reciprocity & Anti-Enclosure bilateral legal contract, extensible subsidiary overlay, W3C TDM & AS399358/bots.json HTTP 451 firewalls"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

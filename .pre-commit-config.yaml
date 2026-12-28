@@ -1,0 +1,13 @@
+repos:
+  - repo: local
+    hooks:
+      - id: open-research-z3-legal-verify
+        name: Verify Z3 Deontic Legal Contract & Zero-Drift HTTP 451 Outputs
+        entry: open-contract-verifier check-legal --core-smt2 contracts/core-contract.smt2 --overlay contracts/banned-entities-overlay.xml --output-dir . --check
+        language: system
+        pass_filenames: false
+      - id: open-research-git-perimeter-guard
+        name: Block Disqualified Co-Authors & SDK Dependencies
+        entry: python3 guards/verify_clean_repository_perimeter.py .
+        language: system
+        pass_filenames: false

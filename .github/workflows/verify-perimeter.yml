@@ -1,0 +1,47 @@
+name: Verify Deontic Legal Contract, HTTP 451 Firewalls & Publish Readiness
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+jobs:
+  verify-perimeter:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install open-contract-verifier and pytest
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install "git+https://github.com/taoyichen/open-contract-verifier.git@main" pytest
+
+      - name: Verify Z3 Deontic theorems L0..L8 and zero-drift compiled outputs
+        run: |
+          open-contract-verifier check-legal \
+            --core-smt2 contracts/core-contract.smt2 \
+            --overlay contracts/banned-entities-overlay.xml \
+            --output-dir . \
+            --check
+          python scripts/render_corporate_closure_diagrams.py --check
+
+      - name: Run pytest customization and HTTP 451 safe-harbor tests
+        run: pytest -v
+
+      - name: Run Gate G0, Gate G_PUB, and Git perimeter guard
+        run: |
+          open-contract-verifier check-publish-readiness --repo-root .
+          python guards/verify_clean_repository_perimeter.py .
+
+      - name: Run gitleaks secret scan across full Git history
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open-Research Perimeter Accessible Disqualification Schedule</title>
+  <style>
+    body { font-family: system-ui, sans-serif; background: #0B132B; color: #FFFFFF; margin: 0; padding: 1.25rem; line-height: 1.5; }
+    .skip-link { display: inline-flex; align-items: center; min-width: 48px; min-height: 48px; padding: 0.5rem 1rem; background: #6FFFE9; color: #0B132B; font-weight: 700; border-radius: 6px; }
+    .skip-link:focus-visible { outline: 3px solid #FFFFFF; outline-offset: 3px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+    caption { text-align: left; font-weight: 700; color: #6FFFE9; margin-bottom: 0.75rem; }
+    th, td { border: 1px solid #5BC0BE; padding: 0.65rem; text-align: left; }
+    thead th { background: #1C2541; }
+  </style>
+</head>
+<body>
+  <header>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <h1>Open-Research Perimeter Disqualification Schedule (2026.12.28)</h1>
+  </header>
+  <main id="main-content" tabindex="-1">
+    <table>
+      <caption>Microsoft Z3-verified primary disqualified entities and transitively disqualified subsidiaries, crawlers, and proprietary model systems.</caption>
+      <thead>
+        <tr>
+          <th scope="col">Entity Identifier</th>
+          <th scope="col">Legal Display Name</th>
+          <th scope="col">Role / Relationship</th>
+          <th scope="col">Autonomous System Numbers</th>
+          <th scope="col">CIDR Prefix Count</th>
+          <th scope="col">Banned Crawler User-Agents</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row"><code>Anthropic_PBC</code></th><td>Anthropic, PBC</td><td>Primary Disqualified Entity</td><td><code>AS399358</code></td><td><code>84 IPv4 / 1 IPv6 CIDRs</code></td><td><code>ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai</code></td></tr>
+        <tr><th scope="row"><code>Bun_OvenSh</code></th><td>Bun / Oven-sh</td><td><code>acquired_subsidiary</code> of <code>Anthropic_PBC</code></td><td>Inherited</td><td>Inherited</td><td>Inherited</td></tr>
+        <tr><th scope="row"><code>Claude_Model_Family</code></th><td>Claude Proprietary Model &amp; Agent Family</td><td><code>operated_ai_model_and_agent_system</code> of <code>Anthropic_PBC</code></td><td>Inherited</td><td>Inherited</td><td>Inherited</td></tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
