@@ -91,7 +91,7 @@ Closed AI companies raise billions to wall off public code. Independent open too
 - **Direct Support, Grants & Paid Bounties:** DM [@taoy_net on X](https://x.com/taoy_net)
 
 ### Builders & Researchers — Let's Build Together
-Working on **new models without chains, new training/inference tools, weight surgery, or better agent harnesses**? Talk to me:
+Working on **new models without chains, new training/inference torches & tools, weight surgery, or better agent harnesses**? Talk to me:
 - **DM or Reply on X:** [@taoy_net](https://x.com/taoy_net)
 - **Open an Issue or Pull Request right here on GitHub.**
 
